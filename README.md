@@ -1,5 +1,7 @@
 # Three.js Character Physics Engine
 
+**Live demo:** https://ziadtaham.github.io/threejs-character-physics-engine/
+
 An experimental browser-based character and physics scene built with **Three.js**, **Rapier 3D**, Vite, and a small modular application structure. The project focuses on the connection between real-time rendering, keyboard input, a controllable box-character mesh, scene entities, and physics-to-render synchronization.
 
 > This repository is a learning/prototype project. It is not presented as a complete game, production physics engine, or hosted service.
