@@ -18,7 +18,9 @@ export default class Physics {
     this.meshMap = new Map();
 
     // setting the physics world
-    import("@dimforge/rapier3d").then((RAPIER) => {
+    import("@dimforge/rapier3d-compat").then(async (RAPIER) => {
+      // the compat build carries its wasm inline; init must be awaited before use
+      await RAPIER.init();
       const gravity = { x: 0, y: -9.81, z: 0 };
       this.world = new RAPIER.World(gravity);
       this.rapier = RAPIER;
